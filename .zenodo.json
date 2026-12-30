@@ -1,0 +1,45 @@
+{
+  "title": "Code and data for: Kolmogorov–Arnold networks on quantum data",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Nguyen, Vu-Quoc-Minh",
+      "affiliation": "Identity Quantum Computing JSC",
+      "orcid": "0009-0007-2748-5107"
+    },
+    {
+      "name": "Truong, Tuan-Vu",
+      "affiliation": "Identity Quantum Computing JSC",
+      "orcid": "0009-0005-6357-6060"
+    },
+    {
+      "name": "Nguyen, Tuan-Long",
+      "affiliation": "Identity Quantum Computing JSC",
+      "orcid": "0009-0008-8355-9569"
+    },
+    {
+      "name": "Tran, Van-Thuyet",
+      "affiliation": "Identity Quantum Computing JSC",
+      "orcid": "0009-0001-2527-8856"
+    },
+    {
+      "name": "Do, Ngoc-Ngoan",
+      "affiliation": "Identity Quantum Computing JSC",
+      "orcid": "0009-0007-9045-7790"
+    },
+    {
+      "name": "Nguyen, Hoang-Long",
+      "affiliation": "Identity Quantum Computing JSC",
+      "orcid": "0009-0005-7922-9266"
+    }
+  ],
+  "description": "Simulation code (Python, PyTorch), analysis scripts and data behind every figure of the paper 'Kolmogorov–Arnold networks on quantum data' by V.-Q.-M. Nguyen, T.-V. Truong, T.-L. Nguyen, V.-T. Tran, N.-N. Do and H.-L. Nguyen. Includes RegKAN, a Kolmogorov–Arnold network on operator inputs whose node is a small quantum register, the plain KA and multivariable quantum signal processing (M-QSP) baselines, the training scripts and run records for the chain of nested anticommutators, the time-evolved observable and the second-order response function, the trained models, the exact rank computations for the limits of plain KA networks, and checks of the constructions and memory counts.",
+  "license": "MIT",
+  "keywords": [
+    "Kolmogorov-Arnold networks",
+    "quantum machine learning",
+    "block encoding",
+    "quantum signal processing",
+    "response functions"
+  ]
+}

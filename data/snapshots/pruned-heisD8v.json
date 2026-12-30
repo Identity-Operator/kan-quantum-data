@@ -1,0 +1,36 @@
+{
+ "source": "sf_heis_D8_free_s1.pt",
+ "target": "heis",
+ "D": 8,
+ "d": 4,
+ "slot_map": [
+  0,
+  1,
+  2
+ ],
+ "sched": [
+  0,
+  1,
+  0
+ ],
+ "raw": [
+  1
+ ],
+ "Q": 46,
+ "Q_source": 88,
+ "cut": 0.02,
+ "usage": {
+  "0": 0.9967,
+  "1": 0.9851,
+  "2": 0.9982,
+  "3": 0.0005
+ },
+ "kinds": [
+  "edge",
+  "pass",
+  "edge",
+  "edge"
+ ],
+ "weights_on": "validation",
+ "classify_on": "validation eigenvalues"
+}
