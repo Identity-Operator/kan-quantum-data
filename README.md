@@ -5,7 +5,7 @@ We show that plain Kolmogorov–Arnold (KA) networks, whose nodes add, cannot ke
 We compare RegKAN with plain KA networks and with multivariable quantum signal processing (M-QSP) circuits on the chain of nested anticommutators, the time-evolved observable and the second-order response function, in exact simulations at equal numbers of queries.
 The repository holds the Python simulation code, the run scripts that produced every data set, the run records and trained models, the scripts that make the paper figures, and the validation checks.
 
-**Paper:** V.-Q.-M. Nguyen, T.-V. Truong, T.-L. Nguyen, V.-T. Tran, N.-N. Do and H.-L. Nguyen, arXiv (to be added) (2026).
+**Paper:** V.-Q.-M. Nguyen, T.-V. Truong, T.-L. Nguyen, V.-T. Tran, N.-N. Do and H.-L. Nguyen, *Kolmogorov–Arnold networks on quantum data*, arXiv preprint (2026).
 
 ## Requirements
 
@@ -84,6 +84,6 @@ Each run script trains one model from one random start and appends its record to
 
 ## How to cite
 
-Please cite the paper (above) and the archived code and data (Zenodo DOI to be added).
+Please cite the paper (above) and the archived code and data on Zenodo, where every release of this repository has its own DOI.
 
 License: MIT (see LICENSE).
